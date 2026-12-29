@@ -1,0 +1,6 @@
+# Port override: host 5432 is occupied by another container; remap to 5433.
+# Internal docker network still uses postgres:5432 — backend is unaffected.
+services:
+  postgres:
+    ports:
+      - "5433:5432"

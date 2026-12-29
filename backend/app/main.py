@@ -1,3 +1,4 @@
+import asyncio
 from contextlib import asynccontextmanager
 
 from fastapi import FastAPI
@@ -19,6 +20,14 @@ async def lifespan(app: FastAPI):
         logger.info("Database initialized")
     except Exception as e:
         logger.warning("DB init skipped (not available): %s", e)
+
+    # Seed sample documents in the background (non-blocking)
+    try:
+        from app.core.seeder import seed_sample_documents
+        asyncio.create_task(seed_sample_documents())
+    except Exception as e:
+        logger.warning("Seeder skipped: %s", e)
+
     yield
     logger.info("Shutting down")
 
@@ -36,8 +45,8 @@ app = FastAPI(
 
 app.add_middleware(
     CORSMiddleware,
-    allow_origins=settings.allowed_origins,
-    allow_credentials=True,
+    allow_origins=["*"],
+    allow_credentials=False,
     allow_methods=["*"],
     allow_headers=["*"],
 )

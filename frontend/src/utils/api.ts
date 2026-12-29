@@ -61,6 +61,10 @@ export async function getMetrics(): Promise<MetricsResponse> {
   return data;
 }
 
+export async function deleteDocument(documentId: number): Promise<void> {
+  await api.delete(`/api/v1/documents/${documentId}`);
+}
+
 export async function getHealth() {
   const { data } = await api.get("/health");
   return data;
