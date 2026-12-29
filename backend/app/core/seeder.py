@@ -4,7 +4,6 @@ documents table is empty. Runs as a background asyncio task so it
 does not delay server startup.
 """
 
-import asyncio
 import hashlib
 
 from sqlalchemy import text as sa_text
