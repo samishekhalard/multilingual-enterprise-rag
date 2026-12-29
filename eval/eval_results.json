@@ -1,0 +1,29 @@
+{
+  "avg_faithfulness": 1.0,
+  "avg_answer_relevancy": 1.0,
+  "avg_latency_ms": 3575.2,
+  "num_samples": 3,
+  "results": [
+    {
+      "question": "What is retrieval-augmented generation?",
+      "answer": "Retrieval-Augmented Generation (RAG) is a technique that enhances large language models by retrieving relevant documents from an external knowledge base before generating a response, improving factual accuracy and reducing hallucinations.",
+      "faithfulness": 1.0,
+      "answer_relevancy": 1.0,
+      "latency_ms": 5410.6
+    },
+    {
+      "question": "ما هو الذكاء الاصطناعي؟",
+      "answer": "الذكاء الاصطناعي هو فرع من علوم الحاسوب يهدف إلى إنشاء أنظمة قادرة على أداء مهام تتطلب عادةً الذكاء البشري، مثل التعلم والتفكير والإدراك والترجمة.",
+      "faithfulness": 1.0,
+      "answer_relevancy": 1.0,
+      "latency_ms": 2434.9
+    },
+    {
+      "question": "Что такое векторная база данных?",
+      "answer": "Векторная база данных — это система хранения и поиска данных, оптимизированная для работы с высокоразмерными векторными представлениями (эмбеддингами). Она обеспечивает эффективный поиск ближайших соседей по семантическому сходству.",
+      "faithfulness": 1.0,
+      "answer_relevancy": 1.0,
+      "latency_ms": 2880.2
+    }
+  ]
+}
