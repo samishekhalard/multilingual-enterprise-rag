@@ -1,8 +1,10 @@
-from typing import List, Tuple, Dict, Any
+from typing import Any, Dict, List, Tuple
+
 import numpy as np
 from rank_bm25 import BM25Okapi
-from sqlalchemy.ext.asyncio import AsyncSession
 from sqlalchemy import text
+from sqlalchemy.ext.asyncio import AsyncSession
+
 from app.core.config import get_settings
 from app.core.logging_config import logger
 from app.rag.embeddings import embed_query

@@ -1,29 +1,44 @@
 {
-  "avg_faithfulness": 1.0,
-  "avg_answer_relevancy": 1.0,
-  "avg_latency_ms": 3575.2,
-  "num_samples": 3,
+  "avg_faithfulness": 0.833,
+  "avg_answer_relevancy": 0.833,
+  "avg_latency_ms": 1569.5,
+  "num_samples": 6,
   "results": [
     {
-      "question": "What is retrieval-augmented generation?",
-      "answer": "Retrieval-Augmented Generation (RAG) is a technique that enhances large language models by retrieving relevant documents from an external knowledge base before generating a response, improving factual accuracy and reducing hallucinations.",
       "faithfulness": 1.0,
-      "answer_relevancy": 1.0,
-      "latency_ms": 5410.6
+      "relevancy": 1.0,
+      "latency_ms": 3818.7,
+      "q": "What is retrieval-augmented generation?"
     },
     {
-      "question": "ما هو الذكاء الاصطناعي؟",
-      "answer": "الذكاء الاصطناعي هو فرع من علوم الحاسوب يهدف إلى إنشاء أنظمة قادرة على أداء مهام تتطلب عادةً الذكاء البشري، مثل التعلم والتفكير والإدراك والترجمة.",
       "faithfulness": 1.0,
-      "answer_relevancy": 1.0,
-      "latency_ms": 2434.9
+      "relevancy": 1.0,
+      "latency_ms": 554.5,
+      "q": "What year was Python created?"
     },
     {
-      "question": "Что такое векторная база данных?",
-      "answer": "Векторная база данных — это система хранения и поиска данных, оптимизированная для работы с высокоразмерными векторными представлениями (эмбеддингами). Она обеспечивает эффективный поиск ближайших соседей по семантическому сходству.",
+      "faithfulness": 0.0,
+      "relevancy": 0.0,
+      "latency_ms": 1155.6,
+      "q": "What is the capital of France?"
+    },
+    {
       "faithfulness": 1.0,
-      "answer_relevancy": 1.0,
-      "latency_ms": 2880.2
+      "relevancy": 1.0,
+      "latency_ms": 1576.2,
+      "q": "ما هو الذكاء الاصطناعي؟"
+    },
+    {
+      "faithfulness": 1.0,
+      "relevancy": 1.0,
+      "latency_ms": 1365.2,
+      "q": "Что такое векторная база данных?"
+    },
+    {
+      "faithfulness": 1.0,
+      "relevancy": 1.0,
+      "latency_ms": 946.9,
+      "q": "What is the speed of light?"
     }
   ]
 }

@@ -1,4 +1,3 @@
-import pytest
 from app.utils.language_detect import detect_language, get_system_prompt
 
 

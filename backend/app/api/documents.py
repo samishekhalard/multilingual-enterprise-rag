@@ -1,15 +1,16 @@
 import hashlib
 import io
-from typing import Optional
-from fastapi import APIRouter, Depends, UploadFile, File, HTTPException, BackgroundTasks
-from sqlalchemy.ext.asyncio import AsyncSession
+
+from fastapi import APIRouter, BackgroundTasks, Depends, File, HTTPException, UploadFile
 from sqlalchemy import text
+from sqlalchemy.ext.asyncio import AsyncSession
+
 from app.core.database import get_db
 from app.core.logging_config import logger
 from app.models.document import Document, DocumentChunk
 from app.models.schemas import DocumentUploadResponse
 from app.rag.embeddings import embed_texts_batch
-from app.utils.chunker import split_text, count_tokens
+from app.utils.chunker import count_tokens, split_text
 from app.utils.language_detect import detect_language
 
 router = APIRouter()

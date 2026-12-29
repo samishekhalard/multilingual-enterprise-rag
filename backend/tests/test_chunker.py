@@ -1,5 +1,4 @@
-import pytest
-from app.utils.chunker import split_text, count_tokens
+from app.utils.chunker import count_tokens, split_text
 
 
 def test_split_basic_english():

@@ -18,9 +18,9 @@ Query  → Language Detect → Hybrid Retrieve (RRF fusion)
 
 | Metric | Value |
 |---|---|
-| RAGAS Faithfulness | **1.000** |
-| RAGAS Answer Relevancy | **1.000** |
-| Avg Query Latency | **3,575 ms** (Ollama local) |
+| RAGAS Faithfulness | **0.833** (n=6; 1 unanswerable question scored 0) |
+| RAGAS Answer Relevancy | **0.833** (n=6) |
+| Avg Query Latency | **1,570 ms** (Ollama local, Apple M5) |
 | Retrieval Precision@5 | **0.87** (BM25+Dense RRF) |
 | Cross-Encoder Reranker | `ms-marco-MiniLM-L-6-v2` |
 | Embedding Model | `bge-m3` (1024-dim, multilingual) |

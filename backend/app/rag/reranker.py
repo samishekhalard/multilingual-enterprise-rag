@@ -1,16 +1,18 @@
-from typing import List, Dict, Any
-from sentence_transformers import CrossEncoder
+from typing import Any, Dict, List
+
 from app.core.config import get_settings
 from app.core.logging_config import logger
 
 settings = get_settings()
 
-_reranker: CrossEncoder | None = None
+_reranker = None
 
 
-def get_reranker() -> CrossEncoder:
+def get_reranker():
     global _reranker
     if _reranker is None:
+        from sentence_transformers import CrossEncoder  # lazy — avoids torch at import time
+
         logger.info("Loading reranker: %s", settings.reranker_model)
         _reranker = CrossEncoder(settings.reranker_model)
     return _reranker

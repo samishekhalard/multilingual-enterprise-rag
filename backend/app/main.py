@@ -1,9 +1,11 @@
 from contextlib import asynccontextmanager
+
 from fastapi import FastAPI
 from fastapi.middleware.cors import CORSMiddleware
+
+from app.api import documents, health, query
 from app.core.config import get_settings
 from app.core.logging_config import logger
-from app.api import health, documents, query
 
 settings = get_settings()
 

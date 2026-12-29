@@ -1,9 +1,9 @@
-from sqlalchemy import Column, Integer, String, Text, DateTime, Float, Index
-from sqlalchemy.dialects.postgresql import ARRAY
-from sqlalchemy.sql import func
 from pgvector.sqlalchemy import Vector
-from app.core.database import Base
+from sqlalchemy import Column, DateTime, Float, Index, Integer, String, Text
+from sqlalchemy.sql import func
+
 from app.core.config import get_settings
+from app.core.database import Base
 
 settings = get_settings()
 

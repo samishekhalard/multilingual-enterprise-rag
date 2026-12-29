@@ -1,6 +1,8 @@
-import httpx
 import asyncio
 from typing import List
+
+import httpx
+
 from app.core.config import get_settings
 from app.core.logging_config import logger
 

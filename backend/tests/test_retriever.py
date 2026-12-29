@@ -1,5 +1,5 @@
 import pytest
-import numpy as np
+
 from app.rag.retriever import HybridRetriever, tokenize
 
 

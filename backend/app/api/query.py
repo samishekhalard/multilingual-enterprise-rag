@@ -1,10 +1,12 @@
 import uuid
+
 from fastapi import APIRouter, Depends
-from sqlalchemy.ext.asyncio import AsyncSession
 from sqlalchemy import text
+from sqlalchemy.ext.asyncio import AsyncSession
+
 from app.core.database import get_db
-from app.core.logging_config import log_query_event, logger
-from app.models.schemas import QueryRequest, QueryResponse, ChunkResult, MetricsResponse
+from app.core.logging_config import log_query_event
+from app.models.schemas import ChunkResult, MetricsResponse, QueryRequest, QueryResponse
 from app.rag.graph import get_rag_app
 
 router = APIRouter()
